@@ -1,0 +1,145 @@
+<!--You are working as a web designer for a travel agency named “Explore World Tours”. The company wants 
+you to create a multimedia-rich webpage that attracts customers by showing different travel destinations. Your webpage should include: Hyperlinks – Add navigation links to sections like Home, Destinations, Booking, and Contact Us. Images – Display at least three destination images with proper captions. Audio – Embed background music that plays when a user clicks the Explore More button. Video – Add a short promotional video of a tourist place that visitors can play/pause. External Link – Provide at least one link to an external travel resource (like a government tourism website).-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore World Tours</title>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+
+        <h1>Welcome to Explore World Tours</h1>
+
+        <p>Your gateway to unforgettable travel experiences!</p>
+
+    </section>
+
+    <hr>
+
+    <!-- Destinations Section -->
+    <section id="destinations">
+
+        <h2>Popular Destinations</h2>
+
+        <figure>
+            <img src="destination1.jpg"
+                 alt="Beautiful beaches of Bali"
+                 width="300">
+
+            <figcaption>Beautiful Beaches of Bali</figcaption>
+        </figure>
+
+        <figure>
+            <img src="destination2.jpg"
+                 alt="Historic landmarks of Rome"
+                 width="300">
+
+            <figcaption>Historic Landmarks of Rome</figcaption>
+        </figure>
+
+        <figure>
+            <img src="destination3.jpg"
+                 alt="Scenic landscapes of New Zealand"
+                 width="300">
+
+            <figcaption>Scenic Landscapes of New Zealand</figcaption>
+        </figure>
+
+    </section>
+
+    <hr>
+
+    <!-- Booking Section -->
+    <section id="booking">
+
+        <h2>Book Your Trip</h2>
+
+        <p>Explore amazing destinations with us!</p>
+
+        <button onclick="playMusic()">
+            Explore More
+        </button>
+
+        <audio id="backgroundMusic" controls>
+            <source src="background-music.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+    </section>
+
+    <hr>
+
+    <!-- Promotional Video Section -->
+    <section id="video">
+
+        <h2>Promotional Video</h2>
+
+        <video width="320" height="240" controls>
+            <source src="promo-video.mp4" type="video/mp4">
+        </video>
+
+    </section>
+
+    <hr>
+
+    <!-- External Travel Link -->
+    <section id="external-link">
+
+        <h2>Learn More About Travel</h2>
+
+        <p>
+            For more travel information, visit the
+            <a href="https://www.travel.state.gov/"
+               target="_blank"
+               rel="noopener noreferrer">
+                U.S. Department of State Travel Website
+            </a>.
+        </p>
+
+    </section>
+
+    <hr>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: hemantprajapati@gmail.com</p>
+
+        <p>Phone: +91 88******33</p>
+
+    </section>
+
+    <!-- JavaScript -->
+    <script>
+
+        function playMusic() {
+
+            let music = document.getElementById("backgroundMusic");
+
+            music.play();
+
+        }
+
+    </script>
+
+</body>
+</html>
