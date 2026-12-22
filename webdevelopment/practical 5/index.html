@@ -1,0 +1,109 @@
+<!--You are hired as a web developer for 
+an online training institute called 
+“SkillUp Academy”. The institute 
+needs a student registration form for 
+enrolling in their upcoming courses. 
+Your form should include the 
+following fields: 
+Text fields – For Full Name, Email, 
+Password, and Phone Number. Radio 
+buttons – To select Gender (Male / 
+Female / Other).Checkboxes – To 
+select Preferred Learning Modes 
+(Online / Offline / Weekend 
+Classes).Dropdown list – To choose a 
+Course (Web Development, Data 
+Science, AI, Cybersecurity).Submit & 
+Reset buttons – To send or clear the 
+form data.-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>SkillUp Academy - Student Registration Form</h1>
+
+    <form action="#" method="post">
+
+        <!-- Personal Information -->
+
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"
+               minlength="6" required>
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"
+               pattern="[0-9]{10}" required>
+        <br><br>
+
+        <!-- Gender Selection -->
+
+        <label>Gender:</label>
+
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <!-- Preferred Learning Modes -->
+
+        <label>Preferred Learning Modes:</label>
+
+        <input type="checkbox" id="online" name="learningModes[]" value="online">
+        <label for="online">Online</label>
+
+        <input type="checkbox" id="offline" name="learningModes[]" value="offline">
+        <label for="offline">Offline</label>
+
+        <input type="checkbox" id="weekend" name="learningModes[]" value="weekend">
+        <label for="weekend">Weekend Classes</label>
+
+        <br><br>
+
+        <!-- Course Selection -->
+
+        <label for="course">Course:</label>
+
+        <select id="course" name="course" required>
+
+            <option value="">Select a Course</option>
+            <option value="webDevelopment">Web Development</option>
+            <option value="dataScience">Data Science</option>
+            <option value="ai">AI</option>
+            <option value="cybersecurity">Cybersecurity</option>
+
+        </select>
+
+        <br><br>
+
+        <!-- Form Buttons -->
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
