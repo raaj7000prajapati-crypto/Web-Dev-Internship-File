@@ -1,0 +1,176 @@
+<!--You are a front-end developer for 
+a college that wants to create a 
+modern and responsive 
+Department Website for students 
+and faculty. The webpage should 
+provide information about the 
+department, faculty members, and 
+available facilities in a clean and 
+organized layout. Your task is to 
+design the webpage using HTML 
+and CSS, applying Flexbox or 
+Grid for different sections. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acro_web</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #153e75;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            list-style: none;
+            padding: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 25px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .faculty-member {
+            text-align: center;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+
+        .faculty-member img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .facilities-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .facility {
+            flex: 1 1 200px;
+            background-color: #e8f0fe;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #153e75;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            section {
+                margin: 10px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Department of Computer Science</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About the Department</h2>
+        <p>
+            The Department of Computer Science at our college is dedicated
+            to providing high-quality education and research opportunities
+            in the field of computer science. Our curriculum is designed
+            to equip students with the necessary skills and knowledge to
+            excel in the rapidly evolving tech industry.
+        </p>
+    </section>
+
+    <section id="faculty">
+        <h2>Faculty Members</h2>
+
+        <div class="faculty-grid">
+            <div class="faculty-member">
+                <img src="professor Kapil sahu.png" alt="Professor Kapil Sahu">
+                <h3>Professor Kapil Sahu</h3>
+                <p>Professor of Data Structures</p>
+            </div>
+
+            <div class="faculty-member">
+                <img src="professor shahida.png" alt="Professor Shahida Khan">
+                <h3>Professor Shahida Khan</h3>
+                <p>Associate Professor of Software Engineering</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="facilities">
+        <h2>Department Facilities</h2>
+
+        <div class="facilities-container">
+            <div class="facility">
+                <h3>Computer Labs</h3>
+                <p>Modern computer labs for practical learning.</p>
+            </div>
+
+            <div class="facility">
+                <h3>Library</h3>
+                <p>Books and resources for students and faculty.</p>
+            </div>
+
+            <div class="facility">
+                <h3>Wi-Fi Campus</h3>
+                <p>Internet access for learning and research.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Department of Computer Science</p>
+    </footer>
+
+</body>
+</html>
